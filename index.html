@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruhani Mehta — AI/ML Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <a href="#home" class="logo">
+            <span class="logo-bracket">&lt;</span>Ruhani<span class="logo-bracket">/&gt;</span>
+        </a>
+
+        <div class="menu-toggle" id="menu-icon">
+            <span></span><span></span><span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Journey</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certs</a>
+            <a href="#contact">Contact</a>
+            <span class="active-nav"></span>
+        </nav>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <i class='bx bx-sun' id="theme-icon"></i>
+        </button>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="home-bg-text">RUHANI</div>
+        <div class="home-content">
+            <div class="home-tag">👋 Available for Opportunities</div>
+            <h1 class="home-title">
+                Hi, I'm <span class="highlight">Ruhani </span>
+            </h1>
+            <div class="typewriter-wrap">
+                <span class="typewriter-prefix">I build</span>
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor-blink">|</span>
+            </div>
+            <p class="home-desc">
+                Driven AI/ML student with strong Python expertise and hands-on experience in building real-world machine learning solutions. Committed to delivering innovative and impactful technology.
+            </p>
+            <div class="home-btns">
+                <a href="#contact" class="btn btn-primary">
+                    <i class='bx bx-briefcase-alt-2'></i> Hire Me
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class='bx bx-chat'></i> Let's Talk
+                </a>
+                <a href="https://drive.google.com/file/d/1bH8Hdef16IlBytsJFMEsBD30eezEtFpI/view?usp=sharing" class="btn btn-outline">
+                    <i class='bx bx-chat'></i> Download Cv
+                </a>
+            </div>
+            <div class="home-social">
+                <a href="https://www.linkedin.com/in/ruhani-mehta-22a15b358?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-link" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/Ruhani-crypto" class="social-link" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                
+                <a href="https://www.instagram.com/_.ruhani_1?igsh=NGYybWdlZWZmdWF3" class="social-link" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+        <div class="home-visual">
+            <div class="profile-3d-wrap">
+                <div class="profile-card-3d">
+                    <div class="profile-card-inner">
+                        <div class="profile-img-wrap">
+                            <div class="profile-img-placeholder">
+    <img src="images\about.jpg" alt="Ruhani Mehta — AI/ML Engineer" loading="lazy">
+</div>
+                            <div class="ring ring-1"></div>
+                            <div class="ring ring-2"></div>
+                            <div class="ring ring-3"></div>
+                        </div>
+                        <div class="profile-card-info">
+                            <span class="profile-name">Ruhani Mehta</span>
+                            <span class="profile-role">AI/ML Engineer</span>
+                            <div class="profile-stats">
+                                <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years</span></div>
+                                <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Projects</span></div>
+                                <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Certs</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Floating tech badges -->
+                <div class="float-badge badge-python">Python</div>
+                <div class="float-badge badge-ml">ML/AI</div>
+                <div class="float-badge badge-flask">Flask</div>
+                <div class="float-badge badge-cpp">C++</div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <span class="section-tag"> who i am</span>
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-visual">
+                <div class="about-img-frame">
+                    <div class="about-img-placeholder">
+    <img src="images/home.png" alt="Ruhani Mehta — About Photo" loading="lazy">
+</div>
+                    <div class="about-frame-border"></div>
+                    <div class="about-code-snippet">
+                        <span class="code-line"><span class="code-kw">const</span> <span class="code-var">ruhani</span> = {</span>
+                        <span class="code-line">  role: <span class="code-str">"AI/ML Eng"</span>,</span>
+                        <span class="code-line">  passion: <span class="code-str">"Innovation"</span>,</span>
+                        <span class="code-line">  status: <span class="code-str">"Open 🟢"</span></span>
+                        <span class="code-line">}</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>Hi there! Glad to see you here. <span class="wave">👋</span></h3>
+                <p>I'm Ruhani Mehta, a passionate B.Tech student specializing in Computer Science and Engineering at Baba Farid College of Engineering and Technology, Bathinda. I love transforming complex problems into elegant, data-driven solutions.</p>
+                <p>Beyond academics, I lead as Vice President of the Coder Club and serve as a Head Teaching Assistant — roles that have honed my leadership, communication, and mentoring abilities.</p>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class='bx bx-code-alt'></i>
+                        <div>
+                            <strong>2+ Projects</strong>
+                            <span>Real-world ML Solutions</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class='bx bx-trophy'></i>
+                        <div>
+                            <strong>7.20 CGPA</strong>
+                            <span>B.Tech Engineering</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class='bx bx-group'></i>
+                        <div>
+                            <strong>Club VP</strong>
+                            <span>Coder Club Leader</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary">Get in Touch <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE -->
+    <section class="education" id="education">
+        <div class="section-header">
+            <span class="section-tag"> my path</span>
+            <h2 class="section-title">My <span class="highlight">Journey</span></h2>
+        </div>
+        <div class="journey-grid">
+            <!-- Education -->
+            <div class="journey-column">
+                <div class="journey-col-header">
+                    <i class='bx bx-graduation'></i>
+                    <h3>Education</h3>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date"><i class='bx bxs-calendar'></i> 2024 – Present</span>
+                            <h4>B.Tech — Engineering</h4>
+                            <p class="timeline-place">Baba Farid College of Engineering and Technology, Bathinda</p>
+                            <p>Second Year undergraduate with CGPA of 7.20, building strong foundations in core engineering and problem-solving.</p>
+                            <span class="timeline-badge">Current</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date"><i class='bx bxs-calendar'></i> 2023 – 2024</span>
+                            <h4>Senior Secondary (Class XII)</h4>
+                            <p class="timeline-place">Shah Satnam Ji Girls School, Sri Gurusar Modia — CBSE</p>
+                            <p>Completed with First Division, demonstrating strong academic discipline and achievement.</p>
+                            <span class="timeline-badge complete">Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience -->
+            <div class="journey-column">
+                <div class="journey-col-header">
+                    <i class='bx bx-briefcase'></i>
+                    <h3>Experience</h3>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date"><i class='bx bxs-calendar'></i> 2024 – Present</span>
+                            <h4>Vice President — Coder Club</h4>
+                            <p class="timeline-place">BFCET, Bathinda</p>
+                            <p>Started as Secretary (1st Year), promoted to Vice President (2nd Year). Leading club operations, organizing technical events, and guiding members.</p>
+                            <span class="timeline-badge">Current</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date"><i class='bx bxs-calendar'></i> 2024 – Present</span>
+                            <h4>Head Teaching Assistant</h4>
+                            <p class="timeline-place">BFCET, Bathinda</p>
+                            <p>Appointed as Class Head / Head TA. Overseeing coordination and academic communication while supporting students and faculty.</p>
+                            <span class="timeline-badge">Current</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date"><i class='bx bxs-calendar'></i> 2024</span>
+                            <h4>Hackathon Volunteer</h4>
+                            <p class="timeline-place">SIH Hackathon, BFCET, Bathinda</p>
+                            <p>Assisted with event coordination, registrations, logistics, and technical support during Smart India Hackathon.</p>
+                            <span class="timeline-badge complete">Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+        <div class="section-header">
+            <span class="section-tag"> what i know</span>
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skills-column">
+                <h3 class="skills-col-title"><i class='bx bx-code-curly'></i> Technical Skills</h3>
+                <div class="skill-bars">
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bxl-python'></i> Python</span>
+                            <span class="skill-pct">80%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-code'></i> C / C++</span>
+                            <span class="skill-pct">70%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-brain'></i> AI & Machine Learning</span>
+                            <span class="skill-pct">75%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bxl-flask'></i> Flask (Backend)</span>
+                            <span class="skill-pct">70%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-window-alt'></i> Tkinter (GUI)</span>
+                            <span class="skill-pct">68%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:68%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bxl-html5'></i> HTML, CSS, JS</span>
+                            <span class="skill-pct">75%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-column">
+                <h3 class="skills-col-title"><i class='bx bx-user-check'></i> Professional Skills</h3>
+                <div class="skill-bars">
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-microphone'></i> Public Speaking</span>
+                            <span class="skill-pct">80%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-crown'></i> Leadership</span>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-group'></i> Teamwork</span>
+                            <span class="skill-pct">88%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-bulb'></i> Problem Solving</span>
+                            <span class="skill-pct">82%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-chat'></i> Communication</span>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name"><i class='bx bx-time-five'></i> Time Management</span>
+                            <span class="skill-pct">78%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Tech Stack Icons -->
+        <div class="tech-stack">
+            <h3 class="tech-stack-title">Tech Stack</h3>
+            <div class="tech-icons">
+                <div class="tech-icon"><i class='bx bxl-python'></i><span>Python</span></div>
+                <div class="tech-icon"><i class='bx bxl-javascript'></i><span>JavaScript</span></div>
+                <div class="tech-icon"><i class='bx bxl-html5'></i><span>HTML5</span></div>
+                <div class="tech-icon"><i class='bx bxl-css3'></i><span>CSS3</span></div>
+                <div class="tech-icon"><i class='bx bxl-github'></i><span>GitHub</span></div>
+                <div class="tech-icon"><i class='bx bx-data'></i><span>NumPy</span></div>
+                <div class="tech-icon"><i class='bx bx-network-chart'></i><span>TensorFlow</span></div>
+                <div class="tech-icon"><i class='bx bx-server'></i><span>Flask</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+ <section class="projects" id="projects">
+        <div class="section-header">
+            <span class="section-tag"> what i've built</span>
+            <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+        </div>
+        <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ml">ML/AI</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+ 
+            <!-- PROJECT 1: AI Study Buddy -->
+            <div class="project-card" data-category="web">
+                <div class="project-card-inner">
+                    <div class="project-img project-img--ai-study">
+                        <div class="project-img-bg">
+                            <div class="proj-icon-wrap">
+                                <i class='bx bx-book-open'></i>
+                                <div class="proj-glow"></div>
+                            </div>
+                            <div class="proj-particles">
+                                <span></span><span></span><span></span>
+                                <span></span><span></span>
+                            </div>
+                            <div class="proj-badge-float">Gemini 2.5</div>
+                            <div class="proj-badge-float proj-badge-2">NLP</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+                            <a href="https://github.com/Ruhani-crypto" target="_blank" class="project-link"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">ML/AI · Web</span>
+                        <h4>AI Study Buddy</h4>
+                        <p>Intelligent Exam Preparation Platform — AI-powered study assistant using <strong>Gemini 2.5</strong>, Flask and Python to analyze question paper PDFs. Features automated flashcard creation and marks-based answer generation (2, 5, 10 marks). 🏆 Presented at <em>AI Learnify Hackathon (Delhi)</em> · 9th position at BFCET Ideathon.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Flask</span><span>Gemini 2.5</span><span>NLP</span><span>PyPDF2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+            <!-- PROJECT 2: Cancer Detection -->
+            <div class="project-card" data-category="ml">
+                <div class="project-card-inner">
+                    <div class="project-img project-img--cancer">
+                        <div class="project-img-bg project-img-bg--cancer">
+                            <div class="proj-icon-wrap">
+                                <i class='bx bx-dna'></i>
+                                <div class="proj-glow proj-glow--red"></div>
+                            </div>
+                            <div class="proj-particles">
+                                <span></span><span></span><span></span>
+                                <span></span><span></span>
+                            </div>
+                            <div class="proj-badge-float">Scikit-learn</div>
+                            <div class="proj-badge-float proj-badge-2">ML Model</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+                            <a href="https://github.com/Ruhani-crypto" target="_blank" class="project-link"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">ML/AI</span>
+                        <h4>Cancer Detection System</h4>
+                        <p>Python-based ML model to accurately classify cancer tumors as <strong>benign or malignant</strong> using Scikit-learn. Includes full data preprocessing, feature engineering, model training and evaluation using accuracy, precision, recall, and F1-score metrics.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+        </div>
+    </section>
+ 
+
+    <!-- CERTIFICATIONS -->
+    <section class="certifications" id="certifications">
+        <div class="section-header">
+            <span class="section-tag"> what i've earned</span>
+            <h2 class="section-title">My <span class="highlight">Certifications</span></h2>
+        </div>
+        <div class="certs-grid">
+ 
+            <div class="cert-card">
+                <div class="cert-icon" style="background: rgba(255,0,0,0.1); border-color: rgba(255,0,0,0.25);">
+                    <i class='bx bxl-java' style="color: #c74634;"></i>
+                </div>
+                <div class="cert-info">
+                    <h4>Oracle University</h4>
+                    <p class="cert-issuer">Oracle — Certified</p>
+                    <p class="cert-year">2024</p>
+                </div>
+                <div class="cert-badge">Verified</div>
+                <a href="https://drive.google.com/file/d/1is5iITg072knTzR8PDwjX6ct3EAUXkw3/view?usp=sharing" class="cert-link"><i class='bx bx-link-external'></i></a>
+            </div>
+ 
+            <div class="cert-card">
+                <div class="cert-icon" style="background: rgba(66,133,244,0.1); border-color: rgba(66,133,244,0.25);">
+                    <i class='bx bxl-google' style="color: #4285f4;"></i>
+                </div>
+                <div class="cert-info">
+                    <h4>Google Gemini Write-off</h4>
+                    <p class="cert-issuer">Google — Competition</p>
+                    <p class="cert-year">2024</p>
+                </div>
+                <div class="cert-badge">Verified</div>
+                <a href="https://drive.google.com/file/d/1roqeT8ys7k5riZr8emrJ_LNvq86yNiSr/view?usp=sharing" class="cert-link"><i class='bx bx-link-external'></i></a>
+            </div>
+ 
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <span class="section-tag"> let's connect</span>
+            <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Let's build something amazing together 🚀</h3>
+                <p>I'm always open to discussing new opportunities, projects, or just having a conversation about AI/ML. Reach out!</p>
+                <div class="contact-details">
+                    <div class="contact-detail">
+                        <i class='bx bx-envelope'></i>
+                        <div>
+                            <strong>Email</strong>
+                            <span>rpcoolkidoz@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class='bx bx-map'></i>
+                        <div>
+                            <strong>Location</strong>
+                            <span>Sukhera Khera, Haryana</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <a href="https://www.linkedin.com/in/ruhani-mehta-22a15b358?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-link" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/Ruhani-crypto" class="social-link" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                
+                <a href="https://www.instagram.com/_.ruhani_1?igsh=NGYybWdlZWZmdWF3" class="social-link" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+            <form class="contact-form" id="contact-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name">Full Name</label>
+                        <span class="form-focus"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">Email Address</label>
+                        <span class="form-focus"></span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder=" ">
+                        <label for="phone">Mobile Number</label>
+                        <span class="form-focus"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder=" " required>
+                        <label for="subject">Subject</label>
+                        <span class="form-focus"></span>
+                    </div>
+                </div>
+                <div class="form-group full-width">
+                    <textarea id="message" rows="5" placeholder=" " required></textarea>
+                    <label for="message">Your Message</label>
+                    <span class="form-focus"></span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <span class="btn-text">Send Message</span>
+                    <i class='bx bx-send'></i>
+                </button>
+                <div class="form-success" id="form-success">
+                    <i class='bx bx-check-circle'></i> Message sent successfully!
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="logo"><span class="logo-bracket">&lt;</span>Ruhani<span class="logo-bracket">/&gt;</span></a>
+                <p>Building the future, one line of code at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certs</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/ruhani-mehta-22a15b358?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-link" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/Ruhani-crypto" class="social-link" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                
+                <a href="https://www.instagram.com/_.ruhani_1?igsh=NGYybWdlZWZmdWF3" class="social-link" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Ruhani Mehta. All Rights Reserved.</p>
+            <a href="#home" class="back-top"><i class='bx bx-chevron-up'></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
